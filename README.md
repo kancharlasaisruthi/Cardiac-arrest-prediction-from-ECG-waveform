@@ -63,6 +63,12 @@ groq
 
 ## Setup
 
+download the dataset from kaggle
+
+https://www.kaggle.com/datasets/engdhay/holter
+
+place the dataset in folder named as dataset
+
 From the project root in PowerShell:
 
 ```powershell
